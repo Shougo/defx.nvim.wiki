@@ -1,1 +1,1 @@
-Welcome to the defx.nvim wiki!
+[bookmark](https://github.com/Shougo/defx.nvim/wiki/Enjoy-defx-with-bookmarks(lol)-with-unite)
